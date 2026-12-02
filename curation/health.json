@@ -1,8 +1,8 @@
 {
- "ok": true,
- "finished_at": "2026-12-01T10:28:50Z",
- "published": true,
- "failed_stage": null,
- "detail": "all 8 pages served, consistent, no stale figures, no embedded bundle older than the corpus",
- "stages_completed": 25
+ "ok": false,
+ "finished_at": "2026-12-02T04:39:34Z",
+ "published": false,
+ "failed_stage": "signal pairs",
+ "detail": "  File \"/srv/apps/build_signal_pairs.py\", line 135, in main\n          con.execute(\"\"\"\n      _duckdb.OutOfMemoryException: Out of Memory Error: could not allocate block of size 256.0 KiB (858.1 MiB/858.3 MiB used)\n      \n      Possible solutions:\n      * Reducing the number of threads (SET threads=X)\n      * Disabling insertion-order preservation (SET preserve_insertion_order=false)\n      * Increas",
+ "stages_completed": 10
 }
