@@ -1,8 +1,8 @@
 {
- "ok": true,
- "finished_at": "2026-12-29T05:05:10Z",
- "published": true,
- "failed_stage": null,
- "detail": "all 8 pages served, consistent, no stale figures, no embedded bundle older than the corpus",
- "stages_completed": 25
+ "ok": false,
+ "finished_at": "2026-12-29T10:25:10Z",
+ "published": false,
+ "failed_stage": "llms.txt",
+ "detail": "               ^^^^^^^^^^^^^^^^^^\n        File \"/usr/lib/python3.12/urllib/request.py\", line 559, in error\n          return self._call_chain(*args)\n                 ^^^^^^^^^^^^^^^^^^^^^^^\n        File \"/usr/lib/python3.12/urllib/request.py\", line 492, in _call_chain\n          result = func(*args)\n                   ^^^^^^^^^^^\n        File \"/usr/lib/python3.12/urllib/request.py\", line 639, in htt",
+ "stages_completed": 20
 }
