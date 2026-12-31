@@ -1,8 +1,8 @@
 {
  "ok": true,
- "finished_at": "2026-12-31T05:08:28Z",
+ "finished_at": "2026-12-31T10:33:54Z",
  "published": true,
  "failed_stage": null,
  "detail": "all 8 pages served, consistent, no stale figures, no embedded bundle older than the corpus",
- "stages_completed": 25
+ "stages_completed": 26
 }
